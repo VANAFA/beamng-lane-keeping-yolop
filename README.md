@@ -2,6 +2,8 @@
 
 End-to-end pipeline for autonomous lane-keeping in BeamNG.tech using a fine-tuned YOLOP backbone and a classical PID fallback. The work covers dataset download, model training, live closed-loop control, and a full set of paper figures.
 
+Poster: [`poster_roadrage.pdf`](poster_roadrage.pdf)
+
 ---
 
 ## Overview
