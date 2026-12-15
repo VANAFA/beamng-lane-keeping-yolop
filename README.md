@@ -4,6 +4,19 @@ End-to-end pipeline for autonomous lane-keeping in BeamNG.tech using a fine-tune
 
 Paper: [`paper_roadrage.pdf`](paper_roadrage.pdf) · Poster: [`poster_roadrage.pdf`](poster_roadrage.pdf)
 
+<!-- paper:start -->
+
+## Paper
+
+[Download PDF](paper_roadrage.pdf)
+
+![paper_roadrage page 1](docs/paper/paper_roadrage-1.png)
+![paper_roadrage page 2](docs/paper/paper_roadrage-2.png)
+![paper_roadrage page 3](docs/paper/paper_roadrage-3.png)
+![paper_roadrage page 4](docs/paper/paper_roadrage-4.png)
+
+<!-- paper:end -->
+
 ---
 
 ## Overview
